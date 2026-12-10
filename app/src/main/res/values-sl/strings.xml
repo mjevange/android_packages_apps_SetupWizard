@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Krmarjenje s tremi gumbi</string>
     <string name="gesture_navigation_short">Poteza</string>
     <string name="navbar_navigation_short">Trije gumbi</string>
-    <string name="hide_gesture_hint">Skrij namig krmarjenja</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">Temna tema uporablja črno ozadje za pomoč pri varčevanju z baterijo na nekaterih zaslonih</string>
     <string name="dark">Temna</string>
     <string name="light">Svetla</string>
-    <string name="pure_black_theme">Uporabi popolnima črno ozadje</string>
     <string name="theme_preview">Predogled teme</string>
     <string name="swipe_up_to_go_home">Potegnite gor za domov</string>
     <string name="tap_home_to_go_home">Tapnite sredinsko navigacijsko ikono za domov</string>

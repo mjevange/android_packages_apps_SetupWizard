@@ -30,7 +30,6 @@
     <string name="navigation_summary">Välj önskad navigeringsmetod</string>
     <string name="gesture_navigation">Gestnavigering</string>
     <string name="navbar_navigation">Navigering med tre knappar</string>
-    <string name="hide_gesture_hint">Dölj ledtråd för gester</string>
     <string name="setup_theme">Tema</string>
     <string name="dark">Mörkt</string>
     <string name="light">Ljust</string>

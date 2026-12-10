@@ -30,5 +30,4 @@
     <string name="navigation_summary">Оберіть бажаний спосіб навігації</string>
     <string name="gesture_navigation">Навігація жестами</string>
     <string name="navbar_navigation">Навігація трьома кнопками</string>
-    <string name="hide_gesture_hint">Ховати панель навігації жестами</string>
 </resources>

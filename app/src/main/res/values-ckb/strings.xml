@@ -57,12 +57,10 @@
     <string name="navbar_navigation">ڕێدۆزی بە 3 دوگمە</string>
     <string name="gesture_navigation_short">ئاماژە</string>
     <string name="navbar_navigation_short">3 دوگمە</string>
-    <string name="hide_gesture_hint">شاردنەوەی نیشانەی ڕێدۆزی بە ئاماژە</string>
     <string name="setup_theme">ڕوکار</string>
     <string name="theme_summary">ڕوکاری تاریک پاشبنەمای ڕەش بەکاردەهێنێت بۆ کەمکردنەوەی بەکارهێنانی باتری لە هەندێک جۆری ڕوونمادا</string>
     <string name="dark">تاریک</string>
     <string name="light">ڕووناک</string>
-    <string name="pure_black_theme">بەکارهێنانی پاشبنەمای تەواو ڕەش</string>
     <string name="theme_preview">پێشبینینی ڕووکار</string>
     <string name="swipe_up_to_go_home">بۆ سەرەوە بخلیسکێنە بۆ چوونە سەرەتا</string>
     <string name="tap_home_to_go_home">دەست لە وێنۆچکەی ناوەڕاستی ڕێدۆزی بدە بۆ چوونە سەرەتا</string>

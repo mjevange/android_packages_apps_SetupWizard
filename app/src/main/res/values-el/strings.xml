@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Πλοήγηση με τρία πλήκτρα</string>
     <string name="gesture_navigation_short">Χειρονομίες</string>
     <string name="navbar_navigation_short"> 3 κουμπιά</string>
-    <string name="hide_gesture_hint">Απόκρυψη υποδείξεων πλοήγησης με χειρονομίες</string>
     <string name="setup_theme">Θέμα</string>
     <string name="theme_summary">Το Σκούρο θέμα χρησιμοποιεί μαύρο φόντο για να συμβάλλει στην αύξηση της διάρκειας της μπαταρίας σε ορισμένες οθόνες</string>
     <string name="dark">Σκούρο</string>
     <string name="light">Ανοιχτόχρωμο</string>
-    <string name="pure_black_theme">Χρήση αμιγούς μαύρου φόντου</string>
     <string name="theme_preview">Προεπισκόπηση θέματος</string>
     <string name="swipe_up_to_go_home">Σύρετε προς τα πάνω για την αρχική σελίδα</string>
     <string name="tap_home_to_go_home">Πατήστε το κεντρικό εικονίδιο πλοήγησης για την αρχική σελίδα</string>

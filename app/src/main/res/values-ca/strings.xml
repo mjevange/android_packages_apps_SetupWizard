@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Navegació de 3 botons</string>
     <string name="gesture_navigation_short">Gest</string>
     <string name="navbar_navigation_short">3 botons</string>
-    <string name="hide_gesture_hint">Amaga l\'indicador de navegació gestual</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">El tema fosc utilitza un fons negre per mantenir la bateria viva durant més temps en algunes pantalles</string>
     <string name="dark">Fosc</string>
     <string name="light">Clar</string>
-    <string name="pure_black_theme">Utilitza un fons negre pur</string>
     <string name="theme_preview">Vista prèvia del tema</string>
     <string name="swipe_up_to_go_home">Llisqueu cap amunt per anar a l\'inici</string>
     <string name="tap_home_to_go_home">Toqueu la icona central de navegació per anar a l\'inici</string>

@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Навигация тремя кнопками</string>
     <string name="gesture_navigation_short">Жесты</string>
     <string name="navbar_navigation_short">Навигационный бар</string>
-    <string name="hide_gesture_hint">Скрыть подсказку навигации жестами</string>
     <string name="setup_theme">Тема</string>
     <string name="theme_summary">Темная тема использует черный фон, чтобы помочь продлить срок службы батареи на некоторых экранах</string>
     <string name="dark">Темная</string>
     <string name="light">Светлая</string>
-    <string name="pure_black_theme">Использовать черный фон</string>
     <string name="theme_preview">Предпросмотр темы</string>
     <string name="swipe_up_to_go_home">Проведите вверх для перехода на главный экран</string>
     <string name="tap_home_to_go_home">Нажмите на значок посередине, чтобы перейти на главный экран</string>

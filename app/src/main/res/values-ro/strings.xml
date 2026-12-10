@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Navigare cu 3 butoane</string>
     <string name="gesture_navigation_short">Gest</string>
     <string name="navbar_navigation_short">3 butoane</string>
-    <string name="hide_gesture_hint">Ascunde indiciile navigării gestuale</string>
     <string name="setup_theme">Temă</string>
     <string name="theme_summary">Tema întunecată folosește un fundal negru pentru a menține bateria în viață mai mult timp pe unele ecrane</string>
     <string name="dark">Întunecat</string>
     <string name="light">Luminos</string>
-    <string name="pure_black_theme">Folosește fundal negru pur</string>
     <string name="theme_preview">Previzualizarea temei</string>
     <string name="swipe_up_to_go_home">Glisați în sus pentru a merge acasă</string>
     <string name="tap_home_to_go_home">Atingeți pictograma de navigare din centru pentru a merge acasă</string>

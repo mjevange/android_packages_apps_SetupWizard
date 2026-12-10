@@ -57,12 +57,10 @@
     <string name="navbar_navigation">3-توپچە يولباشچى</string>
     <string name="gesture_navigation_short">قول ئىشارەت</string>
     <string name="navbar_navigation_short">3 توپچە</string>
-    <string name="hide_gesture_hint">يوشۇرۇن قول ئىشارىتى يولباشچى ئىشارىتى</string>
     <string name="setup_theme">ئۆرنەك</string>
     <string name="theme_summary">قاراڭغۇ ئۆرنەك قارا تەگلىك ئىشلىتىپ بەزى ئېكرانلاردا توكداننىڭ سەرپىياتىنى ئازايتىدۇ</string>
     <string name="dark">قاراڭغۇ</string>
     <string name="light">يورۇق</string>
-    <string name="pure_black_theme">ساپ قارا تەگلىك ئىشلەت</string>
     <string name="theme_preview">ئۆرنەك ئالدىن كۆزىتىش</string>
     <string name="swipe_up_to_go_home">ئۈستىگە سىيرىلسا باش ئېكرانغا قايتىدۇ</string>
     <string name="tap_home_to_go_home">ئوتتۇرىدىكى يولباشچى سىنبەلگە چېكىلسە باش ئېكرانغا قايتىدۇ</string>

@@ -33,5 +33,4 @@
     <string name="navigation_summary">اختر طريقة التنقل المفضلة</string>
     <string name="gesture_navigation">التنقل بالإيماءات</string>
     <string name="navbar_navigation">التنقل باستخدام ثلاثة أزرار</string>
-    <string name="hide_gesture_hint">إخفاء تلميحات التنقل الإيمائي</string>
 </resources>

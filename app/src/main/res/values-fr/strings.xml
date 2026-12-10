@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Navigation à trois boutons</string>
     <string name="gesture_navigation_short">Geste</string>
     <string name="navbar_navigation_short">3 boutons</string>
-    <string name="hide_gesture_hint">Cacher l\'indice de navigation gestuelle</string>
     <string name="setup_theme">Thème</string>
     <string name="theme_summary">Le thème sombre utilise un fond noir pour aider à prolonger l\'autonomie de la batterie sur certains écrans</string>
     <string name="dark">Sombre</string>
     <string name="light">Clair</string>
-    <string name="pure_black_theme">Utiliser un fond noir pur</string>
     <string name="theme_preview">Aperçu du thème</string>
     <string name="swipe_up_to_go_home">Glissez vers le haut pour aller à l\'accueil</string>
     <string name="tap_home_to_go_home">Tapez sur l\'icône centrale de navigation pour aller à l\'accueil</string>

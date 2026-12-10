@@ -57,12 +57,10 @@
     <string name="navbar_navigation">پیمایش ۳ دکمه‌ای</string>
     <string name="gesture_navigation_short">اشاره</string>
     <string name="navbar_navigation_short">سه دکمه</string>
-    <string name="hide_gesture_hint">پنهان کردن نوار اشاره ناوبری</string>
     <string name="setup_theme">پوسته</string>
     <string name="theme_summary">طرح زمینه تیره از پس‌زمینه سیاه استفاده می‌کند تا باتری را برای مدت طولانی‌تری در برخی از صفحه‌ها زنده نگه دارد</string>
     <string name="dark">تاریک</string>
     <string name="light">روشن</string>
-    <string name="pure_black_theme">استفاده از پس‌زمینه کاملاً سیاه</string>
     <string name="theme_preview">پیش‌نمایش پوسته</string>
     <string name="swipe_up_to_go_home">بالا کشیدن برای رفتن به خانه</string>
     <string name="tap_home_to_go_home">برای رفتن به خانه، روی نماد ناوبری مرکزی ضربه بزنید</string>

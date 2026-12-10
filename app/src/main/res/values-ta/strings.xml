@@ -35,7 +35,6 @@
     <string name="navigation_summary">விருப்பமான வழிசெலுத்தல் முறையைத் தேர்வுசெய்க</string>
     <string name="gesture_navigation">மெய்ப்பாடு வழிசெலுத்தல்</string>
     <string name="navbar_navigation">3-பொத்தான் வழிசெலுத்தல்</string>
-    <string name="hide_gesture_hint">மெய்ப்பாடு வழிசெலுத்தல் குறிப்பை மறைக்க</string>
     <string name="setup_theme">தோற்றம்</string>
     <string name="theme_summary">இருள் தோற்றம், சில திரைகளில் மின்கலம் நீண்ட நேரம் நீடிக்கும் வகையில், கருப்புப் பின்னணியைப் பயன்படுத்துகிறது</string>
     <string name="dark">இருள்</string>

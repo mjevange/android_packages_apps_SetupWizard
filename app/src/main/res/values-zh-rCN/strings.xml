@@ -57,12 +57,10 @@
     <string name="navbar_navigation">“三按钮”导航</string>
     <string name="gesture_navigation_short">手势</string>
     <string name="navbar_navigation_short">三键</string>
-    <string name="hide_gesture_hint">隐藏手势导航栏</string>
     <string name="setup_theme">主题</string>
     <string name="theme_summary">深色模式使用黑色背景来帮助电池在一些场景下提升续航能力</string>
     <string name="dark">深色</string>
     <string name="light">浅色</string>
-    <string name="pure_black_theme">使用纯黑背景</string>
     <string name="theme_preview">主题预览</string>
     <string name="swipe_up_to_go_home">向上滑动即可转到主屏幕</string>
     <string name="tap_home_to_go_home">点击中间的导航图标返回首页</string>

@@ -57,12 +57,10 @@
     <string name="navbar_navigation">3 düyməli hərəkət</string>
     <string name="gesture_navigation_short">Jest</string>
     <string name="navbar_navigation_short">3 düymə</string>
-    <string name="hide_gesture_hint">Jestlə hərəkət məsləhətini gizlət</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">Qaranlıq tema, bəzi ekranlarda batareyanın daha uzun müddət dayanmasına kömək etmək üçün qara arxaplan istifadə edir</string>
     <string name="dark">Qaranlıq</string>
     <string name="light">İşıqlı</string>
-    <string name="pure_black_theme">Tamamilə qara arxaplan istifadə et</string>
     <string name="theme_preview">Tema önizləməsi</string>
     <string name="swipe_up_to_go_home">Ana ekran üçün yuxarı sürüşdür</string>
     <string name="tap_home_to_go_home">Ana ekrana getmək üçün mərkəzdəki nav simgəsinə toxun</string>

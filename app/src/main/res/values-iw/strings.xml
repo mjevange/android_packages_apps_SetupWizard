@@ -57,12 +57,10 @@
     <string name="navbar_navigation">ניווט 3 לחצנים</string>
     <string name="gesture_navigation_short">תנועה</string>
     <string name="navbar_navigation_short">3 לחצנים</string>
-    <string name="hide_gesture_hint">הסתרת רמז לנווט מחוות</string>
     <string name="setup_theme">ערכת נושא</string>
     <string name="theme_summary">ערכת נושא כהה משתמשת ברקע שחור כדי לשמור על  זמן סוללה ארוך יותר במסכים מסויימים</string>
     <string name="dark">כהה</string>
     <string name="light">בהיר</string>
-    <string name="pure_black_theme">שימוש ברקע שחור מוחלט</string>
     <string name="theme_preview">תצוגה מקדימה של ערכת הנושא</string>
     <string name="swipe_up_to_go_home">החלקה למעלה תוביל אותך למסך הבית</string>
     <string name="tap_home_to_go_home">הקשה על סמל הניווט האמצעי תוביל אותך למסך הבית</string>

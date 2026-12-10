@@ -57,12 +57,10 @@
     <string name="navbar_navigation">3 ボタン ナビゲーション</string>
     <string name="gesture_navigation_short">ジェスチャー</string>
     <string name="navbar_navigation_short">3ボタン</string>
-    <string name="hide_gesture_hint">ナビゲーションヒントを隠す</string>
     <string name="setup_theme">テーマ</string>
     <string name="theme_summary">ダークテーマは黒い背景を使用して、一部のディスプレイでバッテリーを長持ちさせるのに役立ちます</string>
     <string name="dark">ダーク</string>
     <string name="light">ライト</string>
-    <string name="pure_black_theme">背景色に純粋な黒色を使用</string>
     <string name="theme_preview">テーマプレビュー</string>
     <string name="swipe_up_to_go_home">上にスワイプしてホームに戻る</string>
     <string name="tap_home_to_go_home">中央のナビアイコンをタップしてホームに戻る</string>

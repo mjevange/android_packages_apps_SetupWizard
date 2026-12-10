@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Nascleanúint 3-cnaipe</string>
     <string name="gesture_navigation_short">Gotha</string>
     <string name="navbar_navigation_short">3 gcnaipe</string>
-    <string name="hide_gesture_hint">Folaigh leid loingseoireachta gothaí</string>
     <string name="setup_theme">Téama</string>
     <string name="theme_summary">Úsáideann téama dorcha cúlra dubh chun an ceallraí a choinneáil beo níos faide ar roinnt scáileáin</string>
     <string name="dark">Dorcha</string>
     <string name="light">Solas</string>
-    <string name="pure_black_theme">Úsáid cúlra dubh glan</string>
     <string name="theme_preview">Réamhamharc ar an téama</string>
     <string name="swipe_up_to_go_home">Svaidhpeáil suas chun dul abhaile</string>
     <string name="tap_home_to_go_home">Tapáil an deilbhín nascleanúna lár chun dul abhaile</string>

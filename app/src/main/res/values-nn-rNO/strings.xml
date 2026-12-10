@@ -57,12 +57,10 @@
     <string name="navbar_navigation">Navigasjon med tre knappar</string>
     <string name="gesture_navigation_short">Rørsle</string>
     <string name="navbar_navigation_short">3 knappar</string>
-    <string name="hide_gesture_hint">Gøym navigasjonslina for sveip</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">Mørkt tema brukar svart bakgrunn for å spara straum på enkelte skjermar</string>
     <string name="dark">Mørkt</string>
     <string name="light">Lyst</string>
-    <string name="pure_black_theme">Bruk heilt svart bakgrunn</string>
     <string name="theme_preview">Førehandsvising av tema</string>
     <string name="swipe_up_to_go_home">Sveip opp for å gå til startskjermen</string>
     <string name="tap_home_to_go_home">Trykk på navigasjonsikonet i midten for å gå til startskjermen</string>

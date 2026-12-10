@@ -35,7 +35,6 @@
     <string name="navigation_summary">Bevorzugte Steuerungsmethode auswählen</string>
     <string name="gesture_navigation">Steuerung durch Gesten</string>
     <string name="navbar_navigation">3-Tasten-Steuerung</string>
-    <string name="hide_gesture_hint">Gestensteuerungshinweis ausblenden</string>
     <string name="setup_theme">Darstellung</string>
     <string name="theme_summary">Beim dunklen Design wird ein schwarzer Hintergrund verwendet, um bei bestimmten Displaytypen die Akkulaufzeit zu verbessern</string>
     <string name="dark">Dunkel</string>

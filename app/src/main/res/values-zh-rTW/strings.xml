@@ -35,7 +35,6 @@
     <string name="navigation_summary">選擇首選的導航方式</string>
     <string name="gesture_navigation">手勢導航</string>
     <string name="navbar_navigation">透過 3 個按鈕操作系統</string>
-    <string name="hide_gesture_hint">隱藏手勢導航條</string>
     <string name="setup_theme">佈景主題</string>
     <string name="theme_summary">深色佈景主題使用黑色背景，在某些螢幕上可延長電池續航時間</string>
     <string name="dark">深色</string>
