@@ -61,12 +61,6 @@
     <WizardAction
         id="device_specific"
         wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.DEVICE_SPECIFIC;end">
-        <result wizard:action="recovery_update" />
-    </WizardAction>
-
-    <WizardAction
-        id="recovery_update"
-        wizard:uri="intent:#Intent;action=org.lineageos.setupwizard.LINEAGE_RECOVERY_UPDATE;end">
         <result wizard:action="lineage_settings" />
     </WizardAction>
 
