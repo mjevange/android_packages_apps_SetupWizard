@@ -26,7 +26,4 @@
     <string name="intro_restore_button">Palauta varmuuskopiosta</string>
     <string name="setup_location">Sijaintipalvelut</string>
     <string name="location_access_summary"><b>Salli sovellusten, jotka ovat kysyneet sinulta lupaa</b> käyttää sijaintitietojasi. Tämä saattaa sisältää nykyisen sijaintisi ja aiemmat sijaintisi.</string>
-    <string name="setup_services">LineageOS-ominaisuudet</string>
-    <string name="services_help_improve_cm">Auta parantamaan <xliff:g id="name" example="LineageOS">%s</xliff:g>ia</string>
-    <string name="services_os_nav_keys_label"><b>Käytä näytön navigointipalkkia</b> fyysisten näppäinten sijaan.</string>
 </resources>

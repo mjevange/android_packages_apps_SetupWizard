@@ -15,8 +15,6 @@ import com.google.android.material.button.MaterialButton
 import com.google.android.material.button.MaterialButtonToggleGroup
 import com.google.android.material.materialswitch.MaterialSwitch
 import lineageos.providers.LineageSettings
-import org.lineageos.internal.util.DeviceKeysConstants.KEY_MASK_APP_SWITCH
-import org.lineageos.setupwizard.DISABLE_NAV_KEYS
 import org.lineageos.setupwizard.NAVIGATION_OPTION_KEY
 import org.lineageos.setupwizard.R
 import org.lineageos.setupwizard.SetupWizardApp
@@ -33,14 +31,6 @@ class NavigationSettingsActivity : BaseSetupWizardActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
-        val navBarEnabled = SetupWizardApp.settingsBundle.getBoolean(DISABLE_NAV_KEYS, false)
-
-        val deviceKeys =
-            resources.getInteger(
-                org.lineageos.platform.internal.R.integer.config_deviceHardwareKeys
-            )
-        val hasHomeKey = (deviceKeys and KEY_MASK_APP_SWITCH) != 0
 
         setDescriptionText(getString(R.string.navigation_summary))
 
@@ -84,7 +74,7 @@ class NavigationSettingsActivity : BaseSetupWizardActivity() {
             available--
         }
 
-        if (!navBarEnabled && hasHomeKey || available <= 1) {
+        if (available <= 1) {
             SetupWizardApp.settingsBundle.putString(
                 NAVIGATION_OPTION_KEY,
                 NAV_BAR_MODE_3BUTTON_OVERLAY,

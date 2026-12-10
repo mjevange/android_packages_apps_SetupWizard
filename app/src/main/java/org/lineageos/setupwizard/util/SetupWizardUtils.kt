@@ -35,12 +35,7 @@ import android.util.Log
 import android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL
 import android.view.WindowManagerPolicyConstants.NAV_BAR_MODE_GESTURAL_OVERLAY
 import com.google.android.setupcompat.util.ResultCodes.RESULT_SKIP
-import lineageos.hardware.LineageHardwareManager
-import lineageos.providers.LineageSettings
 import org.json.JSONObject
-import org.lineageos.internal.util.DeviceKeysConstants.KEY_MASK_APP_SWITCH
-import org.lineageos.setupwizard.DISABLE_NAV_KEYS
-import org.lineageos.setupwizard.KEY_SEND_METRICS
 import org.lineageos.setupwizard.LOGV
 import org.lineageos.setupwizard.NAVIGATION_OPTION_KEY
 import org.lineageos.setupwizard.SetupWizardApp
@@ -125,13 +120,6 @@ object SetupWizardUtils {
         if (!isPackageInstalled(context, NAV_BAR_MODE_GESTURAL_OVERLAY)) {
             return
         }
-        val deviceKeys =
-            context.resources.getInteger(
-                org.lineageos.platform.internal.R.integer.config_deviceHardwareKeys
-            )
-        if ((deviceKeys and KEY_MASK_APP_SWITCH) != 0) {
-            return
-        }
         val navigationMode =
             Settings.Secure.getInt(context.contentResolver, Settings.Secure.NAVIGATION_MODE, 0)
         if (navigationMode == NAV_BAR_MODE_GESTURAL) {
@@ -193,8 +181,6 @@ object SetupWizardUtils {
             Settings.Secure.putInt(contentResolver, Settings.Secure.TV_USER_SETUP_COMPLETE, 1)
         }
 
-        handleEnableMetrics(context)
-        handleNavKeys(context)
         handleNavigationOption()
         WallpaperManager.getInstance(context).forgetLoadedWallpaper()
         disableHome(context)
@@ -281,24 +267,6 @@ object SetupWizardUtils {
         )
     }
 
-    private fun handleEnableMetrics(context: Context) {
-        val privacyData = SetupWizardApp.settingsBundle
-        if (privacyData.containsKey(KEY_SEND_METRICS)) {
-            LineageSettings.Secure.putInt(
-                context.contentResolver,
-                LineageSettings.Secure.STATS_COLLECTION,
-                if (privacyData.getBoolean(KEY_SEND_METRICS)) 1 else 0,
-            )
-        }
-    }
-
-    private fun handleNavKeys(context: Context) {
-        val settingsBundle = SetupWizardApp.settingsBundle
-        if (settingsBundle.containsKey(DISABLE_NAV_KEYS)) {
-            writeDisableNavkeysOption(context, settingsBundle.getBoolean(DISABLE_NAV_KEYS))
-        }
-    }
-
     private fun handleNavigationOption() {
         val settingsBundle = SetupWizardApp.settingsBundle
         if (settingsBundle.containsKey(NAVIGATION_OPTION_KEY)) {
@@ -311,26 +279,6 @@ object SetupWizardUtils {
                     UserHandle.USER_CURRENT,
                 )
             }
-        }
-    }
-
-    private fun writeDisableNavkeysOption(context: Context, enabled: Boolean) {
-        val virtualKeysEnabled =
-            LineageSettings.System.getIntForUser(
-                context.contentResolver,
-                LineageSettings.System.FORCE_SHOW_NAVBAR,
-                0,
-                UserHandle.USER_CURRENT,
-            ) != 0
-        if (enabled != virtualKeysEnabled) {
-            LineageSettings.System.putIntForUser(
-                context.contentResolver,
-                LineageSettings.System.FORCE_SHOW_NAVBAR,
-                if (enabled) 1 else 0,
-                UserHandle.USER_CURRENT,
-            )
-            val hardware = LineageHardwareManager.getInstance(context)
-            hardware.set(LineageHardwareManager.FEATURE_KEY_DISABLE, enabled)
         }
     }
 

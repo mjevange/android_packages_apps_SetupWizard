@@ -26,7 +26,4 @@
     <string name="intro_restore_button">Vrati podatke iz sigurnosne kopije</string>
     <string name="setup_location">Usluge lokacije</string>
     <string name="location_access_summary"><b>Dopusti aplikacijama koje traže tvoju dozvolu</b> da koriste informacije o tvojoj lokaciji. Ovo može uključiti tvoju sadašnju i prošle lokacije.</string>
-    <string name="setup_services">Značajke LineageOS-a</string>
-    <string name="services_help_improve_cm">Pomozite poboljšati <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
-    <string name="services_os_nav_keys_label"><b>Koristite navigacijske tipke na zaslonu</b>umjesto hardverskih tipki.</string>
 </resources>
